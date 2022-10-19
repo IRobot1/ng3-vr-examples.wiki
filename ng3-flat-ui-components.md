@@ -3,7 +3,7 @@ Basic clickable button with optional text
 
 [Code](https://github.com/IRobot1/ng3-vr-examples/tree/master/projects/ng3-flat-ui/src/lib/button)
 
-## Inputs
+### Inputs
 | Name | Type | Default | Description |
 |--|--|--|--|
 | text | string | blank | Optional text to show in button |
