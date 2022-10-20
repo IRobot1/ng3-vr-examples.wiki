@@ -16,7 +16,7 @@ Select value from a range
 | enabled | boolean | true | When true, slider can be moved.  When false, interaction is disabled | 
 | buttoncolor | string | Theme button color (#505050) | Slider background color when not active.  Set to override theme color |
 | hovercolor | string | Theme hover color (blue) | Color when mouse or pointer over button.  Set to override theme color |
-| slidercolor | string | Theme slider color (yellow) | Momentary color when mouse clicked, or pointer triggered.  Set to override theme color |
+| slidercolor | string | Theme slider color (yellow) | Momentary color when interaction triggered.  Set to override theme color |
 | selectable | InteractiveObjects | undefined | Add to list of objects ray caster can test for overlap |
 | geometry | BufferGeoemtry | Rounded rectangle shape | Override to provide your own geometry |
 | material | Material | [MeshBasicMaterial](https://threejs.org/docs/#api/en/materials/MeshBasicMaterial) | Override to provide your own material |
