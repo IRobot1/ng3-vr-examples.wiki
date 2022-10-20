@@ -1,7 +1,7 @@
-[Common Inputs](https://github.com/IRobot1/ng3-vr-examples/wiki/Common-Inputs)
+# [Common Inputs](https://github.com/IRobot1/ng3-vr-examples/wiki/Common-Inputs)
 
-[Button](https://github.com/IRobot1/ng3-vr-examples/wiki/Button)
+# [Button](https://github.com/IRobot1/ng3-vr-examples/wiki/Button)
 
-[Icon Button](https://github.com/IRobot1/ng3-vr-examples/wiki/Icon-Button)
+# [Icon Button](https://github.com/IRobot1/ng3-vr-examples/wiki/Icon-Button)
 
-[Checkbox](https://github.com/IRobot1/ng3-vr-examples/wiki/Checkbox)
+# [Checkbox](https://github.com/IRobot1/ng3-vr-examples/wiki/Checkbox)
