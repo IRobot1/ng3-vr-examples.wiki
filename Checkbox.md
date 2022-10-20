@@ -1,5 +1,7 @@
-# Input Checkbox
 Basic checkbox
+
+![image](https://user-images.githubusercontent.com/25032599/197074302-6d313b8e-6b02-42a0-80b0-038e79acb8a5.png)
+
 
 [Code](https://github.com/IRobot1/ng3-vr-examples/tree/master/projects/ng3-flat-ui/src/lib/input-checkbox)
 
