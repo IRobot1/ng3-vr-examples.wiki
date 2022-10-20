@@ -1,5 +1,7 @@
 Basic clickable button with optional text
 
+![image](https://user-images.githubusercontent.com/25032599/197074242-7ae02321-9d1e-449e-ac19-f7393662fa64.png)
+
 [Code](https://github.com/IRobot1/ng3-vr-examples/tree/master/projects/ng3-flat-ui/src/lib/button)
 
 ## Inputs
