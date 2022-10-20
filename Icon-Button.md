@@ -1,5 +1,7 @@
 Basic clickable button with SVG icon.
 
+![image](https://user-images.githubusercontent.com/25032599/197074533-39b51e6e-8ab5-47bd-b3a7-2670c0c066c7.png)
+
 [Code](https://github.com/IRobot1/ng3-vr-examples/blob/master/projects/ng3-flat-ui/src/lib/icon-button)
 
 ## Inputs
@@ -22,7 +24,7 @@ Basic clickable button with SVG icon.
 ## Outputs
 | Name | Type | Description |
 | -- | -- | -- |
-| pressed | boolean | Triggered when button clicked |
+| pressed | boolean | Triggered when button clicked.  Event value is always true. |
 
 ## Examples
 ```html
