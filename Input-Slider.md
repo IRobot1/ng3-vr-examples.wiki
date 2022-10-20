@@ -2,7 +2,7 @@ Select value from a range
 
 ![image](https://user-images.githubusercontent.com/25032599/197077900-e5f5df99-a8b1-4bac-8f88-b4f60467fc60.png)
 
-[input-slider.ts/input-slider.html](https://github.com/IRobot1/ng3-vr-examples/tree/master/projects/ng3-flat-ui/src/lib/input-slider)
+[input-slider code](https://github.com/IRobot1/ng3-vr-examples/tree/master/projects/ng3-flat-ui/src/lib/input-slider)
 
 ## Inputs
 | Name | Type | Default | Description |
