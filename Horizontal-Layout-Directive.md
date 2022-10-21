@@ -1,6 +1,18 @@
 Add to ngt-group to horizontally position child controls based on their width.  This avoids the need to use absolute positioning.
 
+```html
+<ngt-group horizontal-layout [margin]="[0.01, 0, 0]">
+  <flat-ui-label [text]="'icon button'" [width]="0.6"></flat-ui-label>
+  <flat-ui-icon-button [svg]="svg" [enabled]="false" (pressed)="clicked($event)" [selectable]="selectable"></flat-ui-icon-button>
+  <flat-ui-icon-button [url]="'assets/webgl.svg'" [iconcolor]="'#990000'" [selectable]="selectable" (pressed)="clicked($event)"></flat-ui-icon-button>
+</ngt-group>
+```
+
+Always wrap controls with ngt-group to guarantee the order. Otherwise, async loaded controls will appear at the end since they are added last as children of the layout group.
+
 During layout, each visible child's x position is calculated and updated.
+
+Horizontal layout supports a NgtVector3 `margin`.  Use this to add extra space to the left and right of each control.
 
 Layout listens for `WIDTH_CHANGED_EVENT` events.  All ng3-flat-ui dispatch this event when their width changes.
 
@@ -17,4 +29,4 @@ Horizontal layout adds `WIDTH_CHANGED_EVENT` event listeners for any new control
 
 Horizontal layout checks if updates are needed 60 times a second.
 
-[horiztonal layout code](https://github.com/IRobot1/ng3-vr-examples/blob/master/projects/ng3-flat-ui/src/lib/horizontal-layout.directive.ts)
+[horiztonal-layout.ts](https://github.com/IRobot1/ng3-vr-examples/blob/master/projects/ng3-flat-ui/src/lib/horizontal-layout.directive.ts)
