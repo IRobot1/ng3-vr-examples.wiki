@@ -19,7 +19,16 @@ Add to ngt-group to vertically position child controls based on their height.  T
 ```
 Always wrap controls with ngt-group to guarantee the order. Otherwise, async loaded controls will appear at the end since they are added last as children of the layout group.
 
-During layout, each visible child's y position is calculated and updated.
+During layout, `LAYOUT_EVENT` is dispatched to each visible child object.  All flat-ui controls listen for this event and return their width and height
+
+```ts
+    this.mesh.addEventListener(LAYOUT_EVENT, (e: any) => {
+      e.width = this.width;
+      e.height = this.height;
+      e.updated = true;
+    });
+```
+Layout uses this to calculate the child object's y position relative to previous controls.
 
 Vertical layout supports a NgtVector3 `margin`.  Use this to add extra space to the top and bottom of each control.
 
