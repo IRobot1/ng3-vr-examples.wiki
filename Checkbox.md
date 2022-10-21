@@ -9,7 +9,7 @@ Basic checkbox
 | Name | Type | Default | Description |
 |--|--|--|--|
 | checked | boolean | false | When true, checkbox is visible.  When true, checkbox is not visible |
-| enabled | boolean | true | When true, box can be pressed.  When false, press and hover are disabled | 
+| enabled | boolean | true | When true, state can be changed.  When false, interaction is disabled | 
 | width | number | 0.1 | Width and height of checkbox in meters | 
 | buttoncolor | string | Theme button color (#505050) | Button color when not active.  Set to override theme color |
 | hovercolor | string | Theme hover color (blue) | Color when mouse or pointer over button.  Set to override theme color |
