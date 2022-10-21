@@ -27,4 +27,6 @@ Group directives are provided for automatic layout
 * vertical layout
 * horizontal layout
 
-A default theme is provided but can be override. A [matrix theme](https://github.com/IRobot1/ng3-vr-examples/blob/master/src/examples/flat-ui/flat-ui.component.ts#L10) provides example of doing this.
+Input service is provided to manage opening and closing input methods
+
+A [default theme](https://github.com/IRobot1/ng3-vr-examples/blob/master/projects/ng3-flat-ui/src/lib/flat-ui-theme.ts) is provided but can be override. A [matrix theme](https://github.com/IRobot1/ng3-vr-examples/blob/master/src/examples/flat-ui/flat-ui.component.ts#L10) provides example of doing this.
