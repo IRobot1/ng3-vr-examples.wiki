@@ -27,6 +27,6 @@ Group directives are provided for automatic layout
 * [vertical layout](https://github.com/IRobot1/ng3-vr-examples/wiki/Vertical-Layout-Directive)
 * [horizontal layout](https://github.com/IRobot1/ng3-vr-examples/wiki/Horizontal-Layout-Directive)
 
-Input service is provided to manage opening and closing input methods
+[Input Service](https://github.com/IRobot1/ng3-vr-examples/wiki/Input-Service) is provided to manage opening and closing input methods
 
-A [default theme](https://github.com/IRobot1/ng3-vr-examples/blob/master/projects/ng3-flat-ui/src/lib/flat-ui-theme.ts) is provided but can be override. A [matrix theme](https://github.com/IRobot1/ng3-vr-examples/blob/master/src/examples/flat-ui/flat-ui.component.ts#L10) provides example of doing this.
+Theme allows a common palette of colors to be used across all flat-ui controls. A [matrix theme](https://github.com/IRobot1/ng3-vr-examples/blob/master/src/examples/flat-ui/flat-ui.component.ts#L10) provides example of doing this.
