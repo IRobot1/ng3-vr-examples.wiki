@@ -1,7 +1,30 @@
-# [Common Inputs](https://github.com/IRobot1/ng3-vr-examples/wiki/Common-Inputs)
+Components include
 
-# [Button](https://github.com/IRobot1/ng3-vr-examples/wiki/Button)
+* [button](https://github.com/IRobot1/ng3-vr-examples/wiki/Button)
+* [icon button](https://github.com/IRobot1/ng3-vr-examples/wiki/Icon-Button)
+* [checkbox](https://github.com/IRobot1/ng3-vr-examples/wiki/Checkbox)
+* [color](https://github.com/IRobot1/ng3-vr-examples/wiki/Input-Color)
+* [number](https://github.com/IRobot1/ng3-vr-examples/wiki/Input-Number)
+* [slider](https://github.com/IRobot1/ng3-vr-examples/wiki/Input-Slider)
+* [text](https://github.com/IRobot1/ng3-vr-examples/wiki/Input-Text)
+* [toggle](https://github.com/IRobot1/ng3-vr-examples/wiki/Input-Toggle)
+* [label](https://github.com/IRobot1/ng3-vr-examples/wiki/Label)
+* [progress bar](https://github.com/IRobot1/ng3-vr-examples/wiki/Progress-Bar)
+* [radio button](https://github.com/IRobot1/ng3-vr-examples/wiki/Radio-Button)
+* [drop-down list](https://github.com/IRobot1/ng3-vr-examples/wiki/Select)
 
-# [Icon Button](https://github.com/IRobot1/ng3-vr-examples/wiki/Icon-Button)
+Panels include
+* [expansion panel](https://github.com/IRobot1/ng3-vr-examples/wiki/Expansion-Panel)
+* [dragable panel (window)](https://github.com/IRobot1/ng3-vr-examples/wiki/Drag-Panel)
 
-# [Checkbox](https://github.com/IRobot1/ng3-vr-examples/wiki/Checkbox)
+Input methods include
+* [color picker](https://github.com/IRobot1/ng3-vr-examples/wiki/Color-Picker)
+* [keyboard](https://github.com/IRobot1/ng3-vr-examples/wiki/Keyboard)
+* [number pad](https://github.com/IRobot1/ng3-vr-examples/wiki/Numpad)
+* [list](https://github.com/IRobot1/ng3-vr-examples/wiki/List)
+
+Group directives are provided for automatic layout
+* vertical layout
+* horizontal layout
+
+A default theme is provided but can be override. A [matrix theme](https://github.com/IRobot1/ng3-vr-examples/blob/master/src/examples/flat-ui/flat-ui.component.ts#L10) provides example of doing this.
