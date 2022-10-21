@@ -38,4 +38,4 @@ Vertical layout adds `HEIGHT_CHANGED_EVENT` event listeners for any new controls
 
 Vertical layout checks if updates are needed 60 times a second.
 
-[vertical layout code](https://github.com/IRobot1/ng3-vr-examples/blob/master/projects/ng3-flat-ui/src/lib/vertical-layout.directive.ts)
+[vertical-layout.ts](https://github.com/IRobot1/ng3-vr-examples/blob/master/projects/ng3-flat-ui/src/lib/vertical-layout.directive.ts)
