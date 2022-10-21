@@ -8,7 +8,7 @@ Basic checkbox
 ## Inputs
 | Name | Type | Default | Description |
 |--|--|--|--|
-| checked | boolean | false | When true, checkbox is visible.  When true, checkbox is not visible |
+| checked | boolean | false | When true, checkbox is visible.  When false, checkbox is not visible |
 | enabled | boolean | true | When true, state can be changed.  When false, interaction is disabled | 
 | width | number | 0.1 | Width and height of checkbox in meters | 
 | buttoncolor | string | Theme button color (#505050) | Button color when not active.  Set to override theme color |
