@@ -24,8 +24,8 @@ Input methods include
 * [list](https://github.com/IRobot1/ng3-vr-examples/wiki/List)
 
 Group directives are provided for automatic layout
-* vertical layout
-* horizontal layout
+* [vertical layout](https://github.com/IRobot1/ng3-vr-examples/wiki/Vertical-Layout-Directive)
+* [horizontal layout](https://github.com/IRobot1/ng3-vr-examples/wiki/Horizontal-Layout-Directive)
 
 Input service is provided to manage opening and closing input methods
 
