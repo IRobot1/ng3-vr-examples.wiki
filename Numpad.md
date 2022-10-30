@@ -8,21 +8,22 @@ Keypad for number input
 | Name | Type | Default | Description |
 |--|--|--|--|
 | text | string | blank | Text value |
+| popupmaterial | Material | Theme popup material (color gray) | Popup panel background color.  Set to override custom material |
 | selectable | InteractiveObjects | undefined | Add to list of objects ray caster can test for overlap |
-| popupcolor | string | Theme popup color (gray) | Keyboard panel background color.  Set to override theme color |
+| geometry | BufferGeoemtry | Rounded rectangle shape | Override to provide your own button geometry |
 
 ## Outputs
 | Name | Type | Description |
 | -- | -- | -- |
 | pressed | boolean | Triggered when key button pressed |
 | change | number | Triggered when text changed.  Event contains new text |
-| close | boolean | Triggered when interaction outside of numpad. Event value is always true |
+| close | void | Triggered when interaction outside of numpad |
 
 ## Examples
 ```html
 
 <flat-ui-numpad *ngIf="input.shownumpad" [text]="input.method.text"
-                [position]="input.position" [rotation]="input.rotation" [scale]="scale" [selectable]="selectable"
+                [position]="input.position" [rotation]="input.rotation" [selectable]="selectable"
                 (change)="input.method.text = $event" (close)="input.shownumpad=false;input.closeinput()">
 </flat-ui-numpad>
 
