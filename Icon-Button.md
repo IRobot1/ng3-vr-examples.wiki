@@ -11,15 +11,12 @@ Basic clickable button with SVG icon.
 | svg | string | blank | Inline SVG for icon |
 | enabled | boolean | true | When true, button can be pressed.  When false, press and hover are disabled | 
 | width | number | 0.1 | Width and height of button in meters | 
-| active | boolean | false | When true, button displayed as pressed.  When false, not pressed |
-| buttoncolor | string | Theme button color (#505050) | Button color when not active.  Set to override theme color |
-| hovercolor | string | Theme hover color (blue) | Color when mouse or pointer over button.  Set to override theme color |
-| clickcolor | string | Theme click color (cornflowerblue) | Momentary color when mouse clicked, or pointer triggered.  Set to override theme color |
-| iconcolor | string | Theme button icon color (white) | Color of button text.  Set to override theme color |
+| buttonmaterial | Material | Theme button material (color #505050) | Background material.  Set to override with custom material |
+| disabledmaterial | Material | Theme disabled material (color #666666) | Disabled material.  Set to override with custom material |
+| outlinematerial | LineBasicMaterial | Theme outline material (color white) | Outline material.  Set to override with custom material |
+| iconmaterial | Material | [MeshBasicMaterial](https://threejs.org/docs/#api/en/materials/MeshBasicMaterial) | Override to provide your own material |
 | selectable | InteractiveObjects | undefined | Add to list of objects ray caster can test for overlap |
 | geometry | BufferGeoemtry | Rounded rectangle shape | Override to provide your own button geometry |
-| material | Material | [MeshBasicMaterial](https://threejs.org/docs/#api/en/materials/MeshBasicMaterial) | Override to provide your own material |
-| iconmaterial | Material | [MeshBasicMaterial](https://threejs.org/docs/#api/en/materials/MeshBasicMaterial) | Override to provide your own material |
 
 ## Outputs
 | Name | Type | Description |
@@ -31,7 +28,7 @@ Basic clickable button with SVG icon.
 <flat-ui-icon-button [svg]="svg" (pressed)="clicked($event)" [selectable]="selectable"></flat-ui-icon-button>
 
 <flat-ui-icon-button [url]="'assets/sign-in/email.svg'" 
-               [iconmaterial]="bordermaterial" [enabled]="false" [buttoncolor]="backgroundcolor">
+               [iconmaterial]="iconmaterial" [enabled]="false" [buttonmaterial]="buttonmaterial">
 </flat-ui-icon-button>
 ```
 ```ts
