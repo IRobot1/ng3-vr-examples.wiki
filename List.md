@@ -17,7 +17,7 @@ Use buttons below the list to move to first item, move to previous item, move to
 | height | number | 1 | Height of panel in meters |
 | popupmaterial | Material | Theme popup material (color gray) | Popup panel background color.  Set to override custom material |
 | selectable | InteractiveObjects | undefined | Add to list of objects ray caster can test for overlap |
-| geometry | BufferGeoemtry | Rounded rectangle shape | Override to provide your own button geometry |
+| geometry | BufferGeoemtry | Rounded rectangle shape | Override to provide your own geometry for list background |
 
 ## Outputs
 | Name | Type | Description |
