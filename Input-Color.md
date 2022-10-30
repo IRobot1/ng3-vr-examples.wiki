@@ -8,14 +8,12 @@ Show color.  Interact to open color picker
 | Name | Type | Default | Description |
 |--|--|--|--|
 | text | string | Theme button color (#505050) | #rrggbb text color |
+| enabled | boolean | true | When true, color can be changed.  When false, interaction is disabled | 
 | width | number | 0.4 | Width of color box in meters | 
 | height | number | 0.1 | Height of color box in meters |
-| enabled | boolean | true | When true, color can be changed.  When false, interaction is disabled | 
-| buttoncolor | string | Theme button color (#505050) | Button color when not active.  Set to override theme color |
-| hovercolor | string | Theme hover color (blue) | Color when mouse or pointer over button.  Set to override theme color |
+| outlinematerial | LineBasicMaterial | Theme outline material (color white) | Outline material.  Set to override with custom material |
 | selectable | InteractiveObjects | undefined | Add to list of objects ray caster can test for overlap |
 | geometry | BufferGeoemtry | Rounded rectangle shape | Override to provide your own button geometry |
-| material | Material | [MeshBasicMaterial](https://threejs.org/docs/#api/en/materials/MeshBasicMaterial) | Override to provide your own material |
 
 ## Outputs
 | Name | Type | Description |
