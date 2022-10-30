@@ -12,16 +12,13 @@ Basic clickable button with optional text
 | fontsize | number | 0.07 | Size of text within button |
 | width | number | 0.5 | Width of button in meters | 
 | height | number | 0.1 | Height of button in meters |
-| active | boolean | false | When true, button displayed as pressed.  When false, not pressed |
 | enabled | boolean | true | When true, button can be pressed.  When false, press and hover are disabled | 
-| buttoncolor | string | Theme button color (#505050) | Button color when not active.  Set to override theme color |
-| disabledcolor | string | Theme disabled color (#666666) | Button color when disabled.  Set to override theme color |
-| hovercolor | string | Theme hover color (blue) | Color when mouse or pointer over button.  Set to override theme color |
-| clickcolor | string | Theme click color (cornflowerblue) | Momentary color when mouse clicked, or pointer triggered.  Set to override theme color |
-| labelcolor | string | Theme button label color (white) | Color of button text.  Set to override theme color |
+| buttonmaterial | Material | Theme button material (color #505050) | Button color.  Set to override with custom material |
+| disabledmaterial | Material | Theme disabled material (color #666666) | Disabled color.  Set to override with custom material |
+| labelmaterial | Material | Theme label material (color white) | Material used for button text.  Set to override with custom material |
+| outlinematerial | LineBasicMaterial | Theme outline material (color white) | Material used for button outline.  Set to override with custom material |
 | selectable | InteractiveObjects | undefined | Add to list of objects ray caster can test for overlap |
 | geometry | BufferGeoemtry | Rounded rectangle shape | Override to provide your own button geometry |
-| material | Material | [MeshBasicMaterial](https://threejs.org/docs/#api/en/materials/MeshBasicMaterial) | Override to provide your own material |
 
 ## Outputs
 | Name | Type | Description |
@@ -34,9 +31,8 @@ Basic clickable button with optional text
                 (pressed)="execute()">
 </flat-ui-button>
 
-<flat-ui-button [text]="'SIGN UP'" [labelcolor]="textcolor" [selectable]="selectable"
-                [geometry]="buttongeometry" [material]="signupmaterial" [enabled]="isinputvalid"
-                [buttoncolor]="signupcolor" [hovercolor]="hovercolor" [fontsize]="0.1"
-                (pressed)="signupPressed()">
+<flat-ui-button [text]="'SIGN UP'" [labelmaterial]="labelmaterial" [selectable]="selectable"
+                [geometry]="buttongeometry" [buttonmaterial]="signupmaterial" [enabled]="isinputvalid"
+                [fontsize]="0.1" (pressed)="signupPressed()">
 </flat-ui-button>
 ```
