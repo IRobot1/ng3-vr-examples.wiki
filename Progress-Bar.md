@@ -14,11 +14,9 @@ A horizontal progress-bar for indicating progress
 | width | number | 1 | Width of progress bar in meters | 
 | height | number | 0.1 | Height of progress bar in meters |
 | progressheight | number | 0.08 | Height of progress bar display relative to control height |
-| enabled | boolean | true | When true, button can be pressed.  When false, press and hover are disabled | 
-| buttoncolor | string | Theme button color (#505050) | Progress control background color.  Set to override theme color |
-| progress color | string | Theme progress color (lime) | Color of progress bar.  Set to override theme color |
+| backgroundmaterial | Material | Theme button material (color #505050) | Background material.  Set to override with custom material |
+| progressmaterial | Material | Theme progress material (color lime) | Progress material.  Set to override with custom material |
 | geometry | BufferGeoemtry | Rounded rectangle shape | Override to provide your own geometry |
-| material | Material | [MeshBasicMaterial](https://threejs.org/docs/#api/en/materials/MeshBasicMaterial) | Override to provide your own material |
 
 ## Outputs
 None
