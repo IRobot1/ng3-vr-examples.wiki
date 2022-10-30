@@ -11,13 +11,13 @@ Basic checkbox
 | checked | boolean | false | When true, checkbox is visible.  When false, checkbox is not visible |
 | enabled | boolean | true | When true, state can be changed.  When false, interaction is disabled | 
 | width | number | 0.1 | Width and height of checkbox in meters | 
-| buttoncolor | string | Theme button color (#505050) | Button color when not active.  Set to override theme color |
-| hovercolor | string | Theme hover color (blue) | Color when mouse or pointer over button.  Set to override theme color |
-| truecolor | string | Theme true color (cornflowerblue) | Momentary color when mouse clicked, or pointer triggered.  Set to override theme color |
-| iconcolor | string | Theme button icon color (white) | Color of button text.  Set to override theme color |
+| backgroundmaterial | Material | Theme button material (color #505050) | Background material.  Set to override with custom material |
+| disabledmaterial | Material | Theme disabled material (color #666666) | Disabled material.  Set to override with custom material |
+| outlinematerial | LineBasicMaterial | Theme outline material (color white) | Outline material.  Set to override with custom material |
+| checkmaterial | Material | Theme checkbox material (color cornflowerblue) | Checkbox material.  Set to override with custom material |
 | selectable | InteractiveObjects | undefined | Add to list of objects ray caster can test for overlap |
-| geometry | BufferGeoemtry | Rounded rectangle shape | Override to provide your own button geometry |
-| material | Material | [MeshBasicMaterial](https://threejs.org/docs/#api/en/materials/MeshBasicMaterial) | Override to provide your own material |
+| geometry | BufferGeoemtry | Rounded rectangle shape | Override to provide your own background geometry |
+| checkgeometry| BufferGeometry | Plane Geometry | Override to provide your own checkbox geometry |
 
 ## Outputs
 | Name | Type | Description |
