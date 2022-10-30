@@ -8,18 +8,18 @@ Show number value.  Interact to open number pad to modify value.
 | Name | Type | Default | Description |
 |--|--|--|--|
 | text | string | blank | Number value |
+| overflow | number | 6 | Number of characters to display before text is scrolled |
 | min | number | undefined | Optional minimum value.  When set, value is clamped to minimum value |
 | max | number | undefined | Optional maximum value.  When set, value is clamped to maximum value |
-| overflow | number | 6 | Number of characters to display before text is scrolled |
 | width | number | 0.5 | Width of input box in meters | 
 | height | number | 0.1 | Height of input box in meters |
 | enabled | boolean | true | When true, number can be changed.  When false, interaction is disabled | 
-| buttoncolor | string | Theme button color (#505050) | Button color when not active.  Set to override theme color |
-| hovercolor | string | Theme hover color (blue) | Color when mouse or pointer over button.  Set to override theme color |
-| numbercolor | string | Theme number color (lime) | Color of number text.  Set to override theme color |
+| backgroundmaterial | Material | Theme button material (color #505050) | Background material.  Set to override with custom material |
+| disabledmaterial | Material | Theme disabled material (color #666666) | Disabled material.  Set to override with custom material |
+| outlinematerial | LineBasicMaterial | Theme outline material (color white) | Outline material.  Set to override with custom material |
+| numbermaterial | Material | Theme number material (color lime) | Number material.  Set to override with custom material |
 | selectable | InteractiveObjects | undefined | Add to list of objects ray caster can test for overlap |
 | geometry | BufferGeoemtry | Rounded rectangle shape | Override to provide your own button geometry |
-| material | Material | [MeshBasicMaterial](https://threejs.org/docs/#api/en/materials/MeshBasicMaterial) | Override to provide your own material |
 
 ## Outputs
 | Name | Type | Description |
