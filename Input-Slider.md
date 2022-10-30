@@ -14,12 +14,12 @@ Select value from a range
 | width | number | 1 | Width of slider in meters | 
 | height | number | 0.1 | Height of slider in meters |
 | enabled | boolean | true | When true, slider can be moved.  When false, interaction is disabled | 
-| buttoncolor | string | Theme button color (#505050) | Slider background color when not active.  Set to override theme color |
-| hovercolor | string | Theme hover color (blue) | Color when mouse or pointer over button.  Set to override theme color |
-| slidercolor | string | Theme slider color (yellow) | Momentary color when interaction triggered.  Set to override theme color |
+| backgroundmaterial | Material | Theme button material (color #505050) | Background material.  Set to override with custom material |
+| disabledmaterial | Material | Theme disabled material (color #666666) | Disabled material.  Set to override with custom material |
+| outlinematerial | LineBasicMaterial | Theme outline material (color white) | Outline material.  Set to override with custom material |
+| slidermaterial | Material | Theme slider material (color yellow) | Checkbox material.  Set to override with custom material |
 | selectable | InteractiveObjects | undefined | Add to list of objects ray caster can test for overlap |
 | geometry | BufferGeoemtry | Rounded rectangle shape | Override to provide your own geometry |
-| material | Material | [MeshBasicMaterial](https://threejs.org/docs/#api/en/materials/MeshBasicMaterial) | Override to provide your own material |
 
 ## Outputs
 | Name | Type | Description |
