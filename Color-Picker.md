@@ -8,14 +8,14 @@ Interact to pick color and shade.
 | Name | Type | Default | Description |
 |--|--|--|--|
 | colorvalue | string | #ff0000 | #rrggbb text color |
-| popupcolor | string | Theme popup color (gray) | Popup panel background color.  Set to override theme color |
+| popupmaterial | Material | Theme popup material (color gray) | Popup panel background color.  Set to override custom material |
 | selectable | InteractiveObjects | undefined | Add to list of objects ray caster can test for overlap |
 
 ## Outputs
 | Name | Type | Description |
 | -- | -- | -- |
 | colorpicked | text | Triggered when color value changed |
-| close | boolean | Triggered when interaction outside of picker.  Event value is always true |
+| close | void | Triggered when interaction outside of picker |
 
 ## Examples
 ```html
