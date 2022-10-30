@@ -15,21 +15,21 @@ Use buttons below the list to move to first item, move to previous item, move to
 | overflow | number | 20 | Number of characters to display before text is truncated |
 | width | number | 1 | Width of panel in meters | 
 | height | number | 1 | Height of panel in meters |
-| popupcolor | string | Theme popup color (gray) | Popup panel background color. Set to override theme color |
+| popupmaterial | Material | Theme popup material (color gray) | Popup panel background color.  Set to override custom material |
 | selectable | InteractiveObjects | undefined | Add to list of objects ray caster can test for overlap |
-
+| geometry | BufferGeoemtry | Rounded rectangle shape | Override to provide your own button geometry |
 
 ## Outputs
 | Name | Type | Description |
 | -- | -- | -- |
 | change | number | Triggered when list item selected.  Event contains new ListItem (text and data) |
-| close | boolean | Triggered when interaction outside of picker.  Event value is always true |
+| close | void | Triggered when interaction outside of picker |
 
 ## Examples
 ```html
 
 <flat-ui-list *ngIf="input.showlist" [list]="input.list" [selectedtext]="input.method.text"
-              [position]="input.position" [rotation]="input.rotation" [scale]="scale" [selectable]="selectable"
+              [position]="input.position" [rotation]="input.rotation" [selectable]="selectable"
               (change)="input.method.text = $event.text;input.showlist=false" (close)="input.showlist=false;input.closeinput()">
 </flat-ui-list>
 
