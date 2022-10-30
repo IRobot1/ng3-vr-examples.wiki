@@ -21,7 +21,7 @@ Interact to pick color and shade.
 ```html
 
 <flat-ui-color-picker *ngIf="input.showpicker" [colorvalue]="input.method.text"
-                      [position]="input.position" [rotation]="input.rotation" [scale]="scale" [selectable]="selectable"
+                      [position]="input.position" [rotation]="input.rotation" [selectable]="selectable"
                       (colorpicked)="input.method.text = $event" (close)="input.showpicker=false;input.closeinput()">
 </flat-ui-color-picker>
 
