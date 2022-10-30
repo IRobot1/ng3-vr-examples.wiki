@@ -12,16 +12,16 @@ Toggle Boolean state. Interact to toggle state.
 | Name | Type | Default | Description |
 |--|--|--|--|
 | checked | boolean| false | State of toggle position |
+| enabled | boolean | true | When true, toggle can be changed.  When false, interaction is disabled | 
 | width | number | 0.2 | Width of button in meters | 
 | height | number | 0.1 | Height of button in meters |
-| enabled | boolean | true | When true, toggle can be changed.  When false, interaction is disabled | 
-| buttoncolor | string | Theme button color (#505050) | Input toggle background color.  Set to override theme color |
-| hovercolor | string | Theme hover color (blue) | Color when interaction over button.  Set to override theme color |
-| falsecolor| string | Theme false color (white) | Color when state is false.  Set to override theme color |
-| truecolor| string | Theme true color (cornflowerblue) | Color when state is true.  Set to override theme color |
+| backgroundmaterial | Material | Theme button material (color #505050) | Background material.  Set to override with custom material |
+| disabledmaterial | Material | Theme disabled material (color #666666) | Disabled material.  Set to override with custom material |
+| outlinematerial | LineBasicMaterial | Theme outline material (color white) | Outline material.  Set to override with custom material |
+| falsematerial | Material | Theme toggle false material (color white) | Toggle false material.  Set to override with custom material |
+| truematerial | Material | Theme toggle true material (color cornflowerblue) | Toggle true material.  Set to override with custom material |
 | selectable | InteractiveObjects | undefined | Add to list of objects ray caster can test for overlap |
 | geometry | BufferGeoemtry | Rounded rectangle shape | Override to provide your own geometry |
-| material | Material | [MeshBasicMaterial](https://threejs.org/docs/#api/en/materials/MeshBasicMaterial) | Override to provide your own material |
 
 ## Outputs
 | Name | Type | Description |
