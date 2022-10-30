@@ -9,15 +9,15 @@ Basic keyboard text, number and character input.  Currently limited to English o
 |--|--|--|--|
 | text | string | blank | Text value |
 | allowenter | boolean | false | Show Enter key and trigger event |
+| popupmaterial | Material | Theme popup material (color gray) | Popup panel background color.  Set to override custom material |
 | selectable | InteractiveObjects | undefined | Add to list of objects ray caster can test for overlap |
-| keyboardcolor | string | Theme popup color (gray) | Keyboard panel background color.  Set to override theme color |
 
 ## Outputs
 | Name | Type | Description |
 | -- | -- | -- |
 | pressed | boolean | Triggered when key button pressed |
 | change | number | Triggered when text changed.  Event contains new text |
-| close | boolean | Triggered when interaction outside of keyboard. Event value is always true |
+| close | void | Triggered when interaction outside of keyboard |
 
 ## Examples
 ```html
