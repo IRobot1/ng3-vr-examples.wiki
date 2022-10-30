@@ -11,6 +11,7 @@ Basic keyboard text, number and character input.  Currently limited to English o
 | allowenter | boolean | false | Show Enter key and trigger event |
 | popupmaterial | Material | Theme popup material (color gray) | Popup panel background color.  Set to override custom material |
 | selectable | InteractiveObjects | undefined | Add to list of objects ray caster can test for overlap |
+| geometry | BufferGeoemtry | Rounded rectangle shape | Override to provide your own geometry for keyboard background |
 
 ## Outputs
 | Name | Type | Description |
@@ -23,7 +24,7 @@ Basic keyboard text, number and character input.  Currently limited to English o
 ```html
 
 <flat-ui-keyboard *ngIf="input.showkeyboard" [text]="input.method.text"
-                  [position]="input.position" [rotation]="input.rotation" [scale]="scale" [selectable]="selectable"
+                  [position]="input.position" [rotation]="input.rotation" [selectable]="selectable"
                   (change)="input.method.text = $event" (close)="input.showkeyboard=false;input.closeinput()">
 </flat-ui-keyboard>
 
