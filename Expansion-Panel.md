@@ -8,13 +8,13 @@ Expand and collapse panel containing other controls.  Use ng-template to define 
 | Name | Type | Default | Description |
 |--|--|--|--|
 | title | string | blank | Panel title |
+| titleheight | number | 0.1 | Height of title area |
 | overflow | number | 24 | Number of characters to display before text is truncated |
 | width | number | 1 | Width of panel in meters | 
 | height | number | 1 | Height of panel in meters |
-| titleheight | number | 0.1 | Height of title area |
 | expanded | boolean | true | When true, panel is visible.  When false, panel is not visible | 
-| panelcolor | string | Theme panel color (black) | Panel background color.  Set to override theme color |
-| labelcolor | string | Theme label color (blue) | Title text color.  Set to override theme color |
+| panelmaterial | Material | Theme panel material (color black) | Panel background material.  Set to override with custom material |
+| labelmaterial | Material | Theme label material (color white) | Panel title material.  Set to override with custom material |
 | selectable | InteractiveObjects | undefined | Add to list of objects ray caster can test for overlap |
 
 ## Outputs
