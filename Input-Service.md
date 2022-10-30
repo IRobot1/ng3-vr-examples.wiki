@@ -23,3 +23,15 @@ The 4 input methods only need to be declared once in your scene or app.  Only de
                 (change)="input.method.text = $event" (close)="input.shownumpad=false;input.closeinput()">
 </flat-ui-numpad>
 ```
+Add FlatUIInputService as a provider in your component and inject into the constructor
+```ts
+@Component({
+  changeDetection: ChangeDetectionStrategy.OnPush,
+  providers: [FlatUIInputService],
+})
+
+  constructor(
+    public input: FlatUIInputService,
+  ) { }
+
+```
