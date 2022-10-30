@@ -10,7 +10,7 @@ Keypad for number input
 | text | string | blank | Text value |
 | popupmaterial | Material | Theme popup material (color gray) | Popup panel background color.  Set to override custom material |
 | selectable | InteractiveObjects | undefined | Add to list of objects ray caster can test for overlap |
-| geometry | BufferGeoemtry | Rounded rectangle shape | Override to provide your own button geometry |
+| geometry | BufferGeoemtry | Rounded rectangle shape | Override to provide your own geometry for numpad background |
 
 ## Outputs
 | Name | Type | Description |
