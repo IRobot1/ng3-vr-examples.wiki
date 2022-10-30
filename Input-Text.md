@@ -10,16 +10,16 @@ Show text value. Interact to open keyboard to modify value.
 | text | string | blank | Text value |
 | overflow | number | 6 | Number of characters to display before text is scrolled |
 | password | boolean | false | When true, each character is displayed with * |
+| enabled | boolean | true | When true, button can be pressed.  When false, press and hover are disabled | 
 | placeholder | text | undefined | Optional text to show when text is blank |
 | width | number | 0.5 | Width of button in meters | 
 | height | number | 0.1 | Height of button in meters |
-| enabled | boolean | true | When true, button can be pressed.  When false, press and hover are disabled | 
-| buttoncolor | string | Theme button color (#505050) | Input box background color.  Set to override theme color |
-| hovercolor | string | Theme hover color (blue) | Color when interaction over button.  Set to override theme color |
-| textcolor | string | Theme string color (lime) | Color of input text.  Set to override theme color |
+| backgroundmaterial | Material | Theme button material (color #505050) | Background material.  Set to override with custom material |
+| disabledmaterial | Material | Theme disabled material (color #666666) | Disabled material.  Set to override with custom material |
+| outlinematerial | LineBasicMaterial | Theme outline material (color white) | Outline material.  Set to override with custom material |
+| textmaterial | Material | Theme String material (color lime) | String material.  Set to override with custom material |
 | selectable | InteractiveObjects | undefined | Add to list of objects ray caster can test for overlap |
 | geometry | BufferGeoemtry | Rounded rectangle shape | Override to provide your own geometry |
-| material | Material | [MeshBasicMaterial](https://threejs.org/docs/#api/en/materials/MeshBasicMaterial) | Override to provide your own material |
 
 ## Outputs
 | Name | Type | Description |
