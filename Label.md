@@ -11,7 +11,7 @@ Basic text label
 | width | number | 1 | Width of button in meters | 
 | height | number | 0.1 | Height of button in meters |
 | enabled | boolean | true | When true, button can be pressed.  When false, press and hover are disabled | 
-| color | string | Theme label color (white) | Label text color.  Set to override theme color |
+| labelmaterial | Material | Theme label material (color white) | Text color.  Set to override custom material |
 
 ## Outputs
 None
