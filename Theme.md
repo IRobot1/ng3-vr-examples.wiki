@@ -5,8 +5,6 @@ Theme implements the FlatUITheme interface
 interface FlatUITheme {
   LabelColor: string,
   ButtonColor: string,
-  HoverColor: string,
-  ClickColor: string,
   ButtonLabelColor: string,
   NumberColor: string,
   StringColor: string,
@@ -14,14 +12,14 @@ interface FlatUITheme {
   SlideColor: string,
   ToggleFalseColor: string,
   ToggleTrueColor: string,
-  RadioFalseColor: string,
-  RadioTrueColor: string,
   IconColor: string,
   PanelColor: string,
   PopupColor: string,
   SelectColor: string,
   ProgressColor: string,
   DisabledColor: string,
+  OutlineColor: string,
+  ScaleColor: string,
 }
 ```
 
