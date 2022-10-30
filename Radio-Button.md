@@ -10,14 +10,13 @@ Toggle state of a choice.  Interact to toggle state of choice.
 |--|--|--|--|
 | checked | boolean | false | When true, button is filled. When false, button is empty |
 | segments | number | 32 | Roundness of button shape.  See [CircleGeometry](https://threejs.org/docs/index.html?q=circle#api/en/geometries/CircleGeometry)  |
-| width | number | 0.1 | Width and height of button in meters | 
 | enabled | boolean | true | When true, state can be changed.  When false, interaction is disabled | 
-| buttoncolor | string | Theme button color (#505050) | Input box background color.  Set to override theme color |
-| hovercolor | string | Theme hover color (blue) | Color when interaction over button.  Set to override theme color |
-| truecolor | string | Theme true color (lime) | Color of input text.  Set to override theme color |
+| width | number | 0.1 | Width and height of button in meters | 
+| backgroundmaterial | Material | Theme button material (color #505050) | Background material.  Set to override with custom material |
+| disabledmaterial | Material | Theme disabled material (color #666666) | Disabled material.  Set to override with custom material |
+| outlinematerial | LineBasicMaterial | Theme outline material (color white) | Outline material.  Set to override with custom material |
+| radiomaterial | Material | Theme check material (color cornflowerblue) | Radio button material.  Set to override with custom material |
 | selectable | InteractiveObjects | undefined | Add to list of objects ray caster can test for overlap |
-| geometry | BufferGeoemtry | Rounded rectangle shape | Override to provide your own geometry |
-| material | Material | [MeshBasicMaterial](https://threejs.org/docs/#api/en/materials/MeshBasicMaterial) | Override to provide your own material |
 
 ## Outputs
 | Name | Type | Description |
