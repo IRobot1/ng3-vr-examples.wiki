@@ -12,9 +12,9 @@ Components include
 * [progress bar](https://github.com/IRobot1/ng3-vr-examples/wiki/Progress-Bar)
 * [radio button](https://github.com/IRobot1/ng3-vr-examples/wiki/Radio-Button)
 * [drop-down list](https://github.com/IRobot1/ng3-vr-examples/wiki/Select)
-* [icon]()
-* [tab group]()
-* [data grid]()
+* [icon](https://github.com/IRobot1/ng3-vr-examples/wiki/Icon)
+* [tabs](https://github.com/IRobot1/ng3-vr-examples/wiki/Tabs)
+* [data grid](https://github.com/IRobot1/ng3-vr-examples/wiki/Data-Grid)
 
 Panels include
 * [expansion panel](https://github.com/IRobot1/ng3-vr-examples/wiki/Expansion-Panel)
