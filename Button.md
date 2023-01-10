@@ -23,6 +23,7 @@ Basic clickable button with optional text
 ## Outputs
 | Name | Type | Description |
 | -- | -- | -- |
+| hover | boolean | Triggered when pointer over button.  True when over, false when not |
 | pressed | boolean | Triggered when button clicked |
 
 ## Examples
